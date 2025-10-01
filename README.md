@@ -1,6 +1,6 @@
 # Convex Relaxation Simulations
 
-This project contains simulation scripts for evaluating convex relaxations of the graph matching problem.  
+This project contains simulation scripts for evaluating convex relaxations of the graph matching problem. This code is companion to the paper: https://arxiv.org/abs/2503.05323 
 
 ---
 
